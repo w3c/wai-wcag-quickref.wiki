@@ -7,6 +7,7 @@ The link text needs a visual indicator besides blue text SC 1.4.1, consider perh
  Button could toggle text "show all" vs "Hide all"
 
 Andrew Arch:
-* consider a filter for techniques [All / sufficient / advisory / failure]  
-* Responsibilities - use Front-end Developer and User Experience [designer] rather than FED & UX. Presume you'll add others as you progress?
+* Filters - consider a filter for techniques [All / Sufficient / Advisory / Failure]  
+* Responsibilities - use Front-end Developer and User Experience [designer] rather than FED & UX. The acronyms can be added in brackets and then used where appropriate against each criteria for brevity.  
+Presume you'll add others as you progress?
 * Understanding - presume these links are coming, but I miss them already :)
