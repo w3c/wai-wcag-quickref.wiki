@@ -4,5 +4,4 @@
 
 ## Changes in March
 
-See overview here: [March 2015 Changes to the Quickref Mockup
-](March-2015-Changes-to-the-Quickref-Mockup)
+See overview here: [March 2015 Changes](March-2015-Changes-to-the-Quickref-Mockup)
