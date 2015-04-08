@@ -3,6 +3,8 @@ document](http://www.w3.org/WAI/EO/changelogs/cl-wcag2-checklist.html))
 
 **Current Document: [How to Meet WCAG
 2.0](http://www.w3.org/WAI/WCAG20/quickref/)**
+**Redesign Mock-up: [(Mockup) How to Meet WCAG
+2.0](http://w3c.github.io/wai-wcag-quickref/)**
 
 Background
 ----------
