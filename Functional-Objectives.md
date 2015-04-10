@@ -12,13 +12,13 @@ Provide a filterable quick reference to the WCAG 2.0 success criterias with the 
 
 ## Functionality
 
-The following functionality needs to be covered. ([x] denotes working presence in the Mockup/Prototype)
+The following functionality needs to be covered.
 
-- [x] **Filtering** by
-  - [x] Levels
-  - [x] Techniques
-  - [ ] Other categories TBD
-- [ ] **Printing** the current view
-- [ ] **Searching** the content section
-- [ ] **[Checklist output](checklists)** (this needs to be scoped more carefully)
-- [x] Links to other resources (Tutorials, Understanding ect.)
+- **Filtering** by
+  - Levels
+  - Techniques
+  - [TBD] Other categories 
+- [TBD] **Printing** the current view
+- [TBD] **Searching** the content section
+- [TBD] **[Checklist output](checklists)** (this needs to be scoped more carefully)
+- Links to other resources (Tutorials, Understanding ect.)
