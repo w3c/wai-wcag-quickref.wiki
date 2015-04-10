@@ -1,10 +1,6 @@
 ## Purpose
 
-Provide website authors with information or pointers to information that they need to make decisions that will result in accessible websites.
-
-## Objectives
-
-Make it easier to find resources related to WCAG 2.0.
+Make it easier to find resources related to WCAG 2.0 by providing website authors with information (or pointers to information) that they need to make decisions that will result in accessible websites.
 
 ## Approach
 
