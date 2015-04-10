@@ -12,9 +12,10 @@ Provide a filterable quick reference to the WCAG 2.0 success criterias with the 
 
 ## Functionality
 
-The following functionality needs to be covered:
+The following functionality needs to be covered. ([x] denotes presence in the Mockup/Prototype)
 
 - [x] Filtering
 - [x] Printing
 - [x] Searching
 - [ ] Checklist
+- [x] Links to other resources (Tutorials ect.)
