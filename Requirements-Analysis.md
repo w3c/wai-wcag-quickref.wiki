@@ -1,13 +1,13 @@
 (based on [this draft EO
 document](http://www.w3.org/WAI/EO/changelogs/cl-wcag2-checklist.html))
 
-**Current Document: [How to Meet WCAG
-2.0](http://www.w3.org/WAI/WCAG20/quickref/)**
+**Current Document: [How to Meet WCAG 2.0](http://www.w3.org/WAI/WCAG20/quickref/)**
 
-**Redesign Mock-up: [(Mockup) How to Meet WCAG
-2.0](http://w3c.github.io/wai-wcag-quickref/)**
+**Redesign Mock-up: [(Mockup) How to Meet WCAG 2.0](http://w3c.github.io/wai-wcag-quickref/)**
 
 ## Purpose
+
+Help developers find WCAG2.0 accessibility information like techniques and tutorials more easily by updating the [“How to Meet WCAG 2.0”](http://www.w3.org/WAI/WCAG20/quickref/) document („quickref“) with an easier to use interface. This interface shows an overview of WCAG 2.0 by default and allows the user to explore details. It will also make it possible to send out links to the document that reflect the filters that are set. This functionality will help teams to collaborate their accessibility efforts. The new document will also automatically save the current status when leaving the page and provide a checklist mechanism that helps users to keep track of their changes.
 
 ## Background
 
@@ -18,7 +18,7 @@ the “How people with disabilities use the web” or the tutorials) and
 most people have trouble to find the information they need. Some things
 that could help with this:
 
-## Purpose, Goals, Objectives
+## Goals, Objectives
 
 -   Access Hub: Provide authors with (pointers to) information they may
     need.
