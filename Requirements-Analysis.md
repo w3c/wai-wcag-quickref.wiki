@@ -7,8 +7,9 @@ document](http://www.w3.org/WAI/EO/changelogs/cl-wcag2-checklist.html))
 **Redesign Mock-up: [(Mockup) How to Meet WCAG
 2.0](http://w3c.github.io/wai-wcag-quickref/)**
 
-Background
-----------
+## Purpose
+
+## Background
 
 The amount of information provided by WCAG 2.0 Supporting Documents are
 perceived as being too complicated by many. There is also a vast amount
@@ -17,7 +18,7 @@ the “How people with disabilities use the web” or the tutorials) and
 most people have trouble to find the information they need. Some things
 that could help with this:
 
-### Purpose, Goals, Objectives
+## Purpose, Goals, Objectives
 
 -   Access Hub: Provide authors with (pointers to) information they may
     need.
@@ -30,7 +31,7 @@ that could help with this:
 -   Help authors to explore and find out the information that is
     relevant for them.
 
-### Current Version
+## Current Version
 
 What are the tasks the current version is doing well:
 
@@ -44,8 +45,7 @@ What are the tasks the current version is doing well:
     different situations are defined. Then techniques are listed that
     show how to handle that situation.)
 
-Audiences and Tasks
--------------------
+## Audiences and Tasks
 
 ### Audiences
 
