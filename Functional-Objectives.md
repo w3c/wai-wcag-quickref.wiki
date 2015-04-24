@@ -15,6 +15,6 @@ The following functionality needs to be covered.
   - Techniques
   - [TBD] Other categories 
 - [TBD] **Printing** the current view
-- [TBD] **Searching** the content section
+- **Searching** the content section
 - [TBD] **[Checklist output](checklists)** (this needs to be scoped more carefully)
 - Links to other resources (Tutorials, Understanding ect.)
