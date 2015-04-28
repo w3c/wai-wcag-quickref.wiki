@@ -1,3 +1,9 @@
+## Changes in the week of April 27th
+
+* Styling update for success criteria
+* Styling update for overview navigation
+* Moving search to the overview sidebar (we need to work on that name :-)
+
 ## Changes in the weeks of April 13th and April 20th
 
 * Minor search update
