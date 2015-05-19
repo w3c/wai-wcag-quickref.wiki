@@ -1,3 +1,5 @@
+Based on [this EOWG wiki page](https://www.w3.org/WAI/EO/wiki/UT_May_2015/Session_Feedback/Quickref).
+
 Findings
 --------
 
