@@ -155,6 +155,8 @@ Individual Feedback Reports
 -   Braille should be capitalized
 -   Didn’t think location of clear filters.
 
+([Report](https://www.w3.org/WAI/EO/wiki/UT_May_2015/Session_Feedback#Session_8))
+
 ### James
 
 -   Huge problem for developers to understand WCAG
