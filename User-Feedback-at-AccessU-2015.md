@@ -25,7 +25,7 @@ Challenges
 -   What tags should be used?
 -   Who will add tags?
 -   Who will keep tags up to date? [In the future they might just come
-    with the ]
+    with the techniques when developed by WCAG.]
 -   How do we display information so that it is easily accessible?
 
 Individual Feedback Reports
