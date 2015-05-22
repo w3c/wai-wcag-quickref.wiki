@@ -26,7 +26,7 @@ Challenges
 -   Who will add tags?
 -   Who will keep tags up to date? [In the future they might just come
     with the techniques when developed by WCAG.]
--   How do we display information so that it is easily accessible?
+-   How do we display information so that it is easily usable - especially for people who are new and looking for specific info?
 
 Individual Feedback Reports
 ---------------------------
