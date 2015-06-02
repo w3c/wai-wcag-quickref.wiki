@@ -1,3 +1,5 @@
+**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)** | [Back to quickref home page](../wiki)
+
 The Quickref Mockup has changed significantly in the last few weeks, especially the position of the filters, see below.
 
 ## Technical limitations of this mockup:
