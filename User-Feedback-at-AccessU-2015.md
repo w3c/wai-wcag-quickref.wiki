@@ -1,3 +1,5 @@
+**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)** | [Back to quickref home page](../wiki)
+
 Based on [this EOWG wiki page](https://www.w3.org/WAI/EO/wiki/UT_May_2015/Session_Feedback/Quickref).
 
 Findings
