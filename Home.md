@@ -1,3 +1,5 @@
+**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)**
+
 ## Main Resources
 
 * Prototype: [Prototype on Github](https://w3c.github.io/wai-wcag-quickref)
