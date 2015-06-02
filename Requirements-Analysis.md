@@ -1,4 +1,4 @@
-**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)** | [Back to quickref home page](..)
+**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)** | [Back to quickref home page](../wiki)
 
 ## Purpose
 
