@@ -1,5 +1,12 @@
-* [Requirements Analysis](requirements-analysis)
-  * [Functional Objectives](functional-objectives)
-* [Results of User Feedback Sessions @ AccessU 2015](user-feedback-at-accessu-2015)
+## Main Resources
+
+Prototype: [Prototype on Github](https://w3c.github.io/wai-wcag-quickref)
+Requirements: [[Requirements Analysis](requirements-analysis) and [Functional Objectives](functional-objectives)
+
+## Current Work
+* Implement [Results of User Feedback Sessions @ AccessU 2015](user-feedback-at-accessu-2015)
+
+## History
+
 * [Changelog](changelog)
 * [March 2015 Changes](https://github.com/w3c/wai-wcag-quickref/wiki/March-2015-Changes-to-the-Quickref-Mockup)
