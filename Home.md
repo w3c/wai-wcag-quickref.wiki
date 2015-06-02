@@ -1,7 +1,7 @@
 ## Main Resources
 
-Prototype: [Prototype on Github](https://w3c.github.io/wai-wcag-quickref)
-Requirements: [[Requirements Analysis](requirements-analysis) and [Functional Objectives](functional-objectives)
+* Prototype: [Prototype on Github](https://w3c.github.io/wai-wcag-quickref)
+* Requirements: [[Requirements Analysis](requirements-analysis) and [Functional Objectives](functional-objectives)
 
 ## Current Work
 * Implement [Results of User Feedback Sessions @ AccessU 2015](user-feedback-at-accessu-2015)
