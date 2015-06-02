@@ -1,3 +1,5 @@
+**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)** | [Back to quickref home page](../wiki)
+
 ## Purpose
 
 Make it easier to find resources related to WCAG 2.0 by providing website authors with information (or pointers to information) that they need to make decisions that will result in accessible websites.
