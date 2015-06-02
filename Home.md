@@ -6,6 +6,11 @@
 ## Current Work
 * Implement [Results of User Feedback Sessions @ AccessU 2015](user-feedback-at-accessu-2015)
 
+## Planning
+
+* [Deliverables schedule](http://www.w3.org/WAI/EO/2015/deliverables-scheduling#quickref)
+
+
 ## History
 
 * [Changelog](changelog)
