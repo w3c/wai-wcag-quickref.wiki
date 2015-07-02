@@ -6,7 +6,12 @@
 * Requirements: [Requirements Analysis](requirements-analysis) and [Functional Objectives](functional-objectives)
 
 ## Current Work
-* Implement [Results of User Feedback Sessions @ AccessU 2015](user-feedback-at-accessu-2015)
+* Design information 
+
+## Resources
+* [Results of User Feedback Sessions @ AccessU 2015](user-feedback-at-accessu-2015)
+* [Results of User Feedback Sessions @ AutoWCAG Meeting in Utrecht 2015](https://www.w3.org/WAI/EO/wiki/UF_June_2015)
+
 
 ## Planning
 
