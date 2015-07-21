@@ -1,3 +1,7 @@
+[Current prototype](http://w3c.github.io/wai-wcag-quickref/) | [Issues](http://w3c.github.io/wai-wcag-quickref/issues/) | [Add new issues](https://github.com/w3c/wai-wcag-quickref/issues/new)
+
+(Note: Navigation/Scrolling broken in Chrome.)
+
 ## (1) Left column menu
 
 * The user feedback sessions showed the need for clearer navigation
