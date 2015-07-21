@@ -1,6 +1,6 @@
-[Current prototype](http://w3c.github.io/wai-wcag-quickref/) | [Issues](http://w3c.github.io/wai-wcag-quickref/issues/) | [Add new issues](https://github.com/w3c/wai-wcag-quickref/issues/new)
+**[Current prototype](http://w3c.github.io/wai-wcag-quickref/) | [Issues](http://w3c.github.io/wai-wcag-quickref/issues/) | [Add new issues](https://github.com/w3c/wai-wcag-quickref/issues/new)**
 
-<mark>(Note: Navigation/Scrolling broken in Chrome.)</mark>
+<mark style="background-color:yellow;">(Note: Navigation/Scrolling broken in Chrome.)</mark>
 
 ## (1) Left column menu
 
