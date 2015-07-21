@@ -15,7 +15,7 @@
 
 ## Planning
 
-* [Quickref updates]
+* [Quickref updates](quickref-updates)
 * [Deliverables schedule](http://www.w3.org/WAI/EO/2015/deliverables-scheduling#quickref)
 
 
