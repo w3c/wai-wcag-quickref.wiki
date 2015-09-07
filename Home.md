@@ -6,7 +6,7 @@
 * Requirements: [Requirements Analysis](requirements-analysis) and [Functional Objectives](functional-objectives)
 
 ## Current Work
-* Design information 
+* [Tagging success criteria](tagging-success-criteria)
 
 ## User Feedback Session
 * [Results from AccessU 2015](user-feedback-at-accessu-2015)
