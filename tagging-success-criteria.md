@@ -1,63 +1,63 @@
 ```yml
 text-equiv-all: images video audio
 media-equiv-av-only-alt: audio video
-media-equiv-captions: video
+media-equiv-captions: video captioning
 media-equiv-audio-desc: video
-media-equiv-real-time-captions: live video
+media-equiv-real-time-captions: live video captioning
 media-equiv-audio-desc-only: video
-media-equiv-sign: video
+media-equiv-sign: video audio
 media-equiv-extended-ad: video
 media-equiv-text-doc: images video audio
-media-equiv-live-audio-only: audio
+media-equiv-live-audio-only: audio live
 content-structure-separation-programmatic: structure
 content-structure-separation-sequence: structure keyboard
 content-structure-separation-understanding: structure
 visual-audio-contrast-without-color: color contrast
-visual-audio-contrast-dis-audio: audio video
-visual-audio-contrast-contrast:
-visual-audio-contrast-scale:
-visual-audio-contrast-text-presentation:
-visual-audio-contrast7:
-visual-audio-contrast-noaudio:
-visual-audio-contrast-visual-presentation:
-visual-audio-contrast-text-images:
-keyboard-operation-keyboard-operable:
-keyboard-operation-trapping:
-keyboard-operation-all-funcs:
-time-limits-required-behaviors:
-time-limits-pause:
-time-limits-no-exceptions:
-time-limits-postponed:
-time-limits-server-timeout:
-seizure-does-not-violate:
-seizure-three-times:
-navigation-mechanisms-skip:
-navigation-mechanisms-title:
-navigation-mechanisms-focus-order:
-navigation-mechanisms-refs:
-navigation-mechanisms-mult-loc:
-navigation-mechanisms-descriptive:
-navigation-mechanisms-focus-visible:
-navigation-mechanisms-location:
-navigation-mechanisms-link:
-navigation-mechanisms-headings:
-meaning-doc-lang-id:
-meaning-other-lang-id:
-meaning-idioms:
-meaning-located:
-meaning-supplements:
-meaning-pronunciation:
-consistent-behavior-receive-focus:
-consistent-behavior-unpredictable-change:
-consistent-behavior-consistent-locations:
-consistent-behavior-consistent-functionality:
-consistent-behavior-no-extreme-changes-context:
-minimize-error-identified:
-minimize-error-cues:
-minimize-error-suggestions:
-minimize-error-reversible:
-minimize-error-context-help:
-minimize-error-reversible-all:
-ensure-compat-parses:
-ensure-compat-rsv:
+visual-audio-contrast-dis-audio: audio video autoplay control
+visual-audio-contrast-contrast: color contrast
+visual-audio-contrast-scale: text
+visual-audio-contrast-text-presentation: images text
+visual-audio-contrast7: color contrast
+visual-audio-contrast-noaudio: audio
+visual-audio-contrast-visual-presentation: structure text layout
+visual-audio-contrast-text-images: images text
+keyboard-operation-keyboard-operable: keyboard
+keyboard-operation-trapping: keyboard structure
+keyboard-operation-all-funcs: keyboard
+time-limits-required-behaviors: time
+time-limits-pause: control time autoplay
+time-limits-no-exceptions: time
+time-limits-postponed: time
+time-limits-server-timeout: time
+seizure-does-not-violate: autoplay blink
+seizure-three-times: autoplay blink
+navigation-mechanisms-skip: structure navigation
+navigation-mechanisms-title: title structure
+navigation-mechanisms-focus-order: focus keyboard structure
+navigation-mechanisms-refs: links navigation
+navigation-mechanisms-mult-loc: navigation
+navigation-mechanisms-descriptive: labels headings
+navigation-mechanisms-focus-visible: focus
+navigation-mechanisms-location: structure navigation
+navigation-mechanisms-link: links navigation
+navigation-mechanisms-headings: headings structure
+meaning-doc-lang-id: language
+meaning-other-lang-id: language
+meaning-idioms: clarification
+meaning-located: clarification
+meaning-supplements: clarification reading
+meaning-pronunciation: clarification
+consistent-behavior-receive-focus: focus navigation
+consistent-behavior-unpredictable-change: navigation
+consistent-behavior-consistent-locations: navigation consistency
+consistent-behavior-consistent-functionality: consistency
+consistent-behavior-no-extreme-changes-context: consistency links
+minimize-error-identified: errors identification
+minimize-error-cues:labels
+minimize-error-suggestions: errors
+minimize-error-reversible: errors
+minimize-error-context-help: errors
+minimize-error-reversible-all: errors
+ensure-compat-parses: compatibility
+ensure-compat-rsv: compatibility
 ```
