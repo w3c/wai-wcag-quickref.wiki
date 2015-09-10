@@ -6,7 +6,7 @@ On this wiki page I try to collect all the necessary information that should go 
   * Link to more explanatory information on WCAG and accessibility
 
 * Customization
-  * Information about the Customize tab (that could also be a (?) symbol inside the tab?!)
+  * Information about the Filters tab (that could also be a (?) symbol inside the tab?!)
   * Short descriptions on how Tags and Filters work
 
 * Sharing
