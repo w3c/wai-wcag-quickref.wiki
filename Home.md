@@ -7,6 +7,8 @@
 
 ## Current Work
 * [Tagging success criteria](tagging-success-criteria)
+* [Find import inconsistencies](https://github.com/w3c/wai-wcag-quickref/issues/26)
+* [Intro messaging](intro-messaging)
 
 ## User Feedback Session
 * [Results from AccessU 2015](user-feedback-at-accessu-2015)
