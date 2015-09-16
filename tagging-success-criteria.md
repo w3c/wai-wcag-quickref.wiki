@@ -1,1 +1,1 @@
-## [Please comment on this issue](https://github.com/w3c/wai-wcag-quickref/issues/28)
+***This page has moved!*** [Please comment on this issue.](https://github.com/w3c/wai-wcag-quickref/issues/28)
