@@ -2,7 +2,7 @@ Results of the Fall 2015 public review:
 
 ## Major obstacle:
 
-* [Data Inconsistencies](https://github.com/w3c/wai-wcag-quickref/issues/26) —
+* [Data inconsistencies](https://github.com/w3c/wai-wcag-quickref/issues/26) —
   There are a few occations where the data exported from the WCAG is not complete. Working with MichaelC on this.
 
 ## Minor issues/enhancements:
